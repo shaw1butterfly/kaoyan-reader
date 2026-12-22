@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="standard">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 精读生成 · kaoyan-reader</title>
+  <meta name="description" content="选中外刊段落后，一键由本地 DeepSeek 中转生成全文中文翻译与 4 道考研阅读题。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="draft">
+  <!-- 安全说明：本页面不含任何 API Key，也不含人工出题输入表单。
+       原文段落 POST 到 http://127.0.0.1:3001/api/generate-reading-content，
+       密钥只在 api-proxy/.env（已 gitignore）由服务端读取。 -->
+  <header class="topbar">
+    <a class="back-link" href="index.html">← 返回文章库 / 书架</a>
+    <h1 class="topbar-title" id="draft-topbar-title">AI 精读生成</h1>
+    <div class="topbar-actions">
+      <button type="button" id="theme-toggle" class="tb-btn" aria-pressed="false">护眼模式</button>
+      <button type="button" id="open-reader-top" class="tb-btn tb-btn-primary">进入三栏阅读器</button>
+    </div>
+  </header>
+
+  <main class="draft-editor">
+    <!-- 页面固定提示：不随状态变化 -->
+    <div class="ai-notice" id="ai-notice">
+      <strong>⚠ 提示</strong>：译文与题目由 AI 自动生成，建议人工复核原文。
+    </div>
+
+    <section class="editor-section">
+      <h2 class="section-title">原文段落 <span class="section-sub">SOURCE TEXT</span></h2>
+      <div id="draft-meta" class="draft-meta-line"></div>
+      <p class="section-hint">选段功能保留：可在下方原文中框选一段（300–600 词）作为生成依据；不选则默认使用草稿全文。少于 300 词会被中转服务拒绝，超过 600 词自动截取前 600 词。</p>
+      <div id="article-text" class="source-text" aria-label="英文原文段落，可框选"></div>
+      <div class="ai-bar">
+        <button type="button" id="ai-generate" class="primary-btn" disabled>【DeepSeek 生成译文 + 阅读习题】</button>
+        <span id="word-count" class="word-count-pill"></span>
+        <span id="proxy-status" class="proxy-status" aria-live="polite">正在检测本地 AI 代理服务…</span>
+      </div>
+      <div id="proxy-hint" class="proxy-hint">请先启动本地 AI 代理服务：<code>node api-proxy/server.js</code>（密钥放在本机 <code>api-proxy/.env</code>，不进仓库）。代理为可选依赖，未启动时其余看书、答题功能不受影响。</div>
+      <div id="ai-status" class="import-status" aria-live="polite"></div>
+    </section>
+
+    <!-- AI 结果区：仅在成功返回后显示，全部由 AI 输出渲染，没有任何待填写占位框 -->
+    <div id="ai-result" class="ai-result" hidden>
+      <section class="editor-section">
+        <h2 class="section-title">全文中文翻译 <span class="section-sub">FULL TRANSLATION</span></h2>
+        <div id="translation-body" class="ai-translation"></div>
+      </section>
+
+      <section class="editor-section">
+        <div class="home-toolbar">
+          <h2 class="section-title">考研阅读习题 <span class="section-sub">READING QUESTIONS</span></h2>
+          <span id="question-count" class="count-pill"></span>
+        </div>
+        <p class="section-hint">固定顺序：1 细节事实题 · 2 推理判断题 · 3 主旨/作者态度题 · 4 词义猜测题。题目保持原有结构，可直接作答、交卷并自动判分；也可进入三栏阅读器继续精读。</p>
+        <div id="question-list" class="ai-question-list"></div>
+        <div class="quiz-actions">
+          <button type="button" id="submit-btn" class="primary-btn">交卷并查看解析</button>
+          <button type="button" id="reset-btn" class="mini-btn">重置重做</button>
+          <span id="score" class="score-pill"></span>
+        </div>
+        <div class="editor-actions">
+          <button type="button" id="open-reader" class="mini-btn">进入三栏阅读器（复用本机草稿）</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- 自定义弹窗：代理未启动 / 请求失败 / JSON 异常时提示，不用 alert 以免阻塞页面 -->
+  <div id="error-modal" class="modal" hidden>
+    <div class="modal-card" role="alertdialog" aria-modal="true" aria-labelledby="modal-title">
+      <h3 id="modal-title">提示</h3>
+      <p id="modal-body"></p>
+      <button type="button" id="modal-close" class="primary-btn">知道了</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>原文仅供个人学习与研究使用，版权归原刊物所有，不作商业用途。AI 生成内容建议人工复核。</p>
+  </footer>
+
+  <script src="js/data/articles.js"></script>
+  <script src="js/draft.js"></script>
+</body>
+</html>

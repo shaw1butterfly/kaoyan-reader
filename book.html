@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="standard">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>电子书预览 · kaoyan-reader</title>
+  <meta name="description" content="外刊电子书预览：浏览全书目录与章节，框选段落一键生成考研精读草稿。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="book">
+  <!-- 安全限制：本页只能读取 Node 脚本已导出的章节数据（js/data/books/<id>.js），
+       或由用户手动选择单个电子书文件（File/Blob），不能遍历本地磁盘目录。 -->
+  <header class="topbar">
+    <a class="back-link" href="index.html">← 返回文章库 / 书架</a>
+    <h1 class="topbar-title" id="book-topbar-title">电子书预览</h1>
+    <div class="topbar-actions">
+      <button type="button" id="theme-toggle" class="tb-btn" aria-pressed="false">护眼模式</button>
+      <button type="button" id="goto-pick" class="tb-btn tb-btn-primary">选取段落</button>
+    </div>
+  </header>
+
+  <div class="book-import-bar">
+    <label class="file-label" for="book-file">打开本地电子书</label>
+    <input type="file" id="book-file" accept=".epub,.mobi,.pdf,.txt,.md,text/plain">
+    <span class="book-import-hint">支持 .epub / .mobi / 可复制文本 .pdf / .txt / .md；扫描版与加密文档无法提取文字。上传仅做临时预览，不写入项目文件。</span>
+    <span id="book-status" class="import-status" aria-live="polite"></span>
+  </div>
+  <!-- 未导出 / 解析失败时显眼提示：状态来自 books.js 的 textStatus（--export-text 产物） -->
+  <div id="book-mode-hint" class="book-mode-hint" hidden></div>
+
+  <div class="book-layout" id="book-layout">
+    <aside class="book-toc" aria-label="全书目录">
+      <div class="rail-head">目录 <span class="rail-head-en">CONTENTS</span></div>
+      <div id="book-meta" class="book-meta"></div>
+      <nav id="chapter-nav" class="chapter-nav"></nav>
+    </aside>
+
+    <main class="book-main">
+      <div id="chapter-head" class="chapter-head"></div>
+      <!-- 框选这里面的英文段落，再点右栏「用选中段落生成草稿」 -->
+      <article id="book-content" class="book-content" aria-live="polite"></article>
+      <div id="book-empty" class="empty-hint" hidden></div>
+    </main>
+
+    <aside class="book-side" id="pick-panel" aria-label="选取段落生成精读草稿">
+      <h2 class="section-title">转为精读练习</h2>
+      <p class="section-hint">在中栏用鼠标框选一段英文，或直接用本章全文生成草稿。草稿只含原文 / 标题 / 来源，其余需人工补全。</p>
+      <div id="selection-info" class="selection-info">当前未选中文本</div>
+      <div class="book-side-actions">
+        <button type="button" id="pick-btn" class="primary-btn">用选中段落生成草稿</button>
+        <button type="button" id="pick-chapter-btn" class="mini-btn">用本章全文生成草稿</button>
+      </div>
+      <div id="draft-box" class="draft-box" hidden>
+        <div id="draft-body"></div>
+        <button type="button" id="to-reader-btn" class="primary-btn">进入三栏精读阅读器 →</button>
+        <button type="button" id="draft-edit" class="primary-btn">【DeepSeek 生成译文 + 阅读习题】</button>
+        <button type="button" id="draft-download" class="mini-btn">下载 JS 片段（供脚本合并）</button>
+        <p class="import-note">草稿写入本机 localStorage，阅读器会自动读取；正式入库请用 <code>node scripts/scan-economist.js --merge 片段.js</code> 并人工补全生词、长难句、短语、考研习题与翻译。</p>
+      </div>
+      <div class="book-warning">导入只是生成草稿，务必人工校验原文、词义、长难句、题目逻辑之后再入库提交到 git。</div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>原文仅供个人学习与研究使用，版权归原刊物所有，不作商业用途。网页不能遍历本地文件夹，批量扫描请运行 Node 脚本。</p>
+  </footer>
+
+  <script src="js/data/books.js"></script>
+  <script src="js/data/articles.js"></script>
+  <script src="js/vendor/jszip.min.js"></script>
+  <script src="js/vendor/epub.min.js"></script>
+  <script src="js/vendor/pdf.min.js"></script>
+  <script src="js/vendor/ebook-parse.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>

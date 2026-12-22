@@ -1,0 +1,41 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+
+# 【重要】本地中转服务密钥：绝不提交到 GitHub
+.env
+.env.*
+!.env.example
+api-proxy/.env
+api-proxy/.env.*
+!api-proxy/.env.example
+
+# 系统 / 编辑器缓存
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时草稿
+drafts/
+*.draft.*
+*.tmp
+*.temp
+~$*
+
+# 缓存与日志
+.cache/
+*.log
+npm-debug.log*
+
+# Node 扫描脚本产生的本地清单与备份（含本机绝对路径，不入库）
+scripts/economist-index.json
+scripts/reading-drafts.json
+js/data/articles.js.bak
+*.bak
+
+# 注意：js/data/books.js、js/data/books/、assets/covers/ 是书架视图的数据与封面，
+#       属于站点资源，必须入库；不要加进忽略规则。

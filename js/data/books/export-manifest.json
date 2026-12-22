@@ -1,0 +1,1562 @@
+{
+  "generatedAt": "2026-12-22T06:40:43.968Z",
+  "command": "node scripts/scan-economist.js --export-text",
+  "statusField": "textStatus: ready = 正文已导出 / not-exported = 未导出 / parse-fail = 实际解析失败",
+  "total": 103,
+  "ready": 103,
+  "notExported": 0,
+  "parseFail": 0,
+  "exportedThisRun": 103,
+  "log": {
+    "ready": [
+      {
+        "title": "The Economist · 2025-01-04",
+        "chapters": 60,
+        "words": 56991
+      },
+      {
+        "title": "The Economist · 2025-01-11",
+        "chapters": 79,
+        "words": 71601
+      },
+      {
+        "title": "The Economist · 2025-01-18",
+        "chapters": 73,
+        "words": 64451
+      },
+      {
+        "title": "The Economist · 2025-01-25",
+        "chapters": 73,
+        "words": 64944
+      },
+      {
+        "title": "The Economist · 2025-02-01",
+        "chapters": 72,
+        "words": 65417
+      },
+      {
+        "title": "The Economist · 2025-02-08",
+        "chapters": 71,
+        "words": 63803
+      },
+      {
+        "title": "The Economist · 2025-02-15",
+        "chapters": 77,
+        "words": 68310
+      },
+      {
+        "title": "The Economist · 2025-02-22",
+        "chapters": 70,
+        "words": 65784
+      },
+      {
+        "title": "The Economist · 2025-03-01",
+        "chapters": 83,
+        "words": 74275
+      },
+      {
+        "title": "The Economist · 2025-03-08",
+        "chapters": 73,
+        "words": 66652
+      },
+      {
+        "title": "The Economist · 2025-03-15",
+        "chapters": 77,
+        "words": 68901
+      },
+      {
+        "title": "The Economist · 2025-03-22",
+        "chapters": 75,
+        "words": 65250
+      },
+      {
+        "title": "The Economist · 2025-03-29",
+        "chapters": 74,
+        "words": 67724
+      },
+      {
+        "title": "The Economist · 2025-04-05",
+        "chapters": 75,
+        "words": 67395
+      },
+      {
+        "title": "The Economist · 2025-04-12",
+        "chapters": 75,
+        "words": 67047
+      },
+      {
+        "title": "The Economist · 2025-04-19",
+        "chapters": 86,
+        "words": 67961
+      },
+      {
+        "title": "The Economist · 2025-04-26",
+        "chapters": 88,
+        "words": 68206
+      },
+      {
+        "title": "The Economist · 2025-05-03",
+        "chapters": 72,
+        "words": 64724
+      },
+      {
+        "title": "The Economist · 2025-05-10",
+        "chapters": 77,
+        "words": 67438
+      },
+      {
+        "title": "The Economist · 2025-05-17",
+        "chapters": 75,
+        "words": 67191
+      },
+      {
+        "title": "The Economist · 2025-05-24",
+        "chapters": 73,
+        "words": 64945
+      },
+      {
+        "title": "The Economist · 2025-05-31",
+        "chapters": 78,
+        "words": 71320
+      },
+      {
+        "title": "The Economist · 2025-06-07",
+        "chapters": 68,
+        "words": 66260
+      },
+      {
+        "title": "The Economist · 2025-06-14",
+        "chapters": 69,
+        "words": 64771
+      },
+      {
+        "title": "The Economist · 2025-06-21",
+        "chapters": 73,
+        "words": 64974
+      },
+      {
+        "title": "The Economist · 2025-06-28",
+        "chapters": 71,
+        "words": 65639
+      },
+      {
+        "title": "The Economist · 2025-07-05",
+        "chapters": 75,
+        "words": 66063
+      },
+      {
+        "title": "The Economist · 2025-07-12",
+        "chapters": 73,
+        "words": 66961
+      },
+      {
+        "title": "The Economist · 2025-07-19",
+        "chapters": 71,
+        "words": 64306
+      },
+      {
+        "title": "The Economist · 2025-07-26",
+        "chapters": 71,
+        "words": 85123
+      },
+      {
+        "title": "The Economist · 2025-08-02",
+        "chapters": 73,
+        "words": 64499
+      },
+      {
+        "title": "The Economist · 2025-08-09",
+        "chapters": 70,
+        "words": 66002
+      },
+      {
+        "title": "The Economist · 2025-08-16",
+        "chapters": 73,
+        "words": 62743
+      },
+      {
+        "title": "The Economist · 2025-08-23",
+        "chapters": 72,
+        "words": 63439
+      },
+      {
+        "title": "The Economist · 2025-08-30",
+        "chapters": 70,
+        "words": 68996
+      },
+      {
+        "title": "The Economist · 2025-09-06",
+        "chapters": 73,
+        "words": 64206
+      },
+      {
+        "title": "The Economist · 2025-09-13",
+        "chapters": 76,
+        "words": 66916
+      },
+      {
+        "title": "The Economist · 2025-09-20",
+        "chapters": 73,
+        "words": 68896
+      },
+      {
+        "title": "The Economist · 2025-09-27",
+        "chapters": 73,
+        "words": 68307
+      },
+      {
+        "title": "The Economist · 2025-10-04",
+        "chapters": 76,
+        "words": 64823
+      },
+      {
+        "title": "The Economist · 2025-10-11",
+        "chapters": 69,
+        "words": 70277
+      },
+      {
+        "title": "The Economist · 2025-10-18",
+        "chapters": 79,
+        "words": 72147
+      },
+      {
+        "title": "The Economist · 2025-10-25",
+        "chapters": 70,
+        "words": 64628
+      },
+      {
+        "title": "The Economist · 2025-11-01",
+        "chapters": 76,
+        "words": 65454
+      },
+      {
+        "title": "The Economist · 2025-11-08",
+        "chapters": 79,
+        "words": 80006
+      },
+      {
+        "title": "The Economist · 2025-11-15",
+        "chapters": 71,
+        "words": 63978
+      },
+      {
+        "title": "The Economist · 2025-11-22",
+        "chapters": 70,
+        "words": 67126
+      },
+      {
+        "title": "The Economist · 2025-11-29",
+        "chapters": 74,
+        "words": 64103
+      },
+      {
+        "title": "The Economist · 2025-12-06",
+        "chapters": 76,
+        "words": 64805
+      },
+      {
+        "title": "The Economist · 2025-12-13",
+        "chapters": 74,
+        "words": 68975
+      },
+      {
+        "title": "The Economist · 2025-12-20",
+        "chapters": 72,
+        "words": 85383
+      },
+      {
+        "title": "The Economist · 2025-12-27",
+        "chapters": 74,
+        "words": 87873
+      },
+      {
+        "title": "The Economist · 2026-01-03",
+        "chapters": 60,
+        "words": 55513
+      },
+      {
+        "title": "The Economist · 2026-01-10",
+        "chapters": 67,
+        "words": 61553
+      },
+      {
+        "title": "The Economist · 2026-01-17",
+        "chapters": 76,
+        "words": 68871
+      },
+      {
+        "title": "The Economist · 2026-01-24",
+        "chapters": 72,
+        "words": 62825
+      },
+      {
+        "title": "The Economist · 2026-01-31",
+        "chapters": 73,
+        "words": 69206
+      },
+      {
+        "title": "The Economist · 2026-02-07",
+        "chapters": 78,
+        "words": 68914
+      },
+      {
+        "title": "The Economist · 2026-02-14",
+        "chapters": 73,
+        "words": 65520
+      },
+      {
+        "title": "The Economist · 2026-02-21",
+        "chapters": 72,
+        "words": 71590
+      },
+      {
+        "title": "The Economist · 2026-02-28",
+        "chapters": 74,
+        "words": 66886
+      },
+      {
+        "title": "The Economist · 2026-03-07",
+        "chapters": 67,
+        "words": 62348
+      },
+      {
+        "title": "The Economist · 2026-03-14",
+        "chapters": 75,
+        "words": 69776
+      },
+      {
+        "title": "The Economist · 2026-03-21",
+        "chapters": 72,
+        "words": 68639
+      },
+      {
+        "title": "The Economist · 2026-03-28",
+        "chapters": 83,
+        "words": 72595
+      },
+      {
+        "title": "The Economist · 2026-04-04",
+        "chapters": 70,
+        "words": 66320
+      },
+      {
+        "title": "The Economist · 2026-04-11",
+        "chapters": 74,
+        "words": 65755
+      },
+      {
+        "title": "The Economist · 2026-04-18",
+        "chapters": 77,
+        "words": 69267
+      },
+      {
+        "title": "The Economist · 2026-04-25",
+        "chapters": 73,
+        "words": 69668
+      },
+      {
+        "title": "The Economist · 2026-05-02",
+        "chapters": 73,
+        "words": 64653
+      },
+      {
+        "title": "The Economist · 2026-05-09",
+        "chapters": 75,
+        "words": 66494
+      },
+      {
+        "title": "The Economist · 2026-05-16",
+        "chapters": 73,
+        "words": 69085
+      },
+      {
+        "title": "The Economist · 2026-05-23",
+        "chapters": 74,
+        "words": 69022
+      },
+      {
+        "title": "The Economist · 2026-05-30",
+        "chapters": 68,
+        "words": 65585
+      },
+      {
+        "title": "The Economist · 2026-06-06",
+        "chapters": 79,
+        "words": 73218
+      },
+      {
+        "title": "The Economist · 2026-06-13",
+        "chapters": 78,
+        "words": 72060
+      },
+      {
+        "title": "The Economist · 2026-06-20",
+        "chapters": 76,
+        "words": 65839
+      },
+      {
+        "title": "The Economist · 2026-06-27",
+        "chapters": 73,
+        "words": 67637
+      },
+      {
+        "title": "The Economist · 2026-07-04",
+        "chapters": 72,
+        "words": 74681
+      },
+      {
+        "title": "The Economist · 2026-07-11",
+        "chapters": 74,
+        "words": 71163
+      },
+      {
+        "title": "The Economist · 2026-07-18",
+        "chapters": 69,
+        "words": 65668
+      },
+      {
+        "title": "The Economist · 2026-07-25",
+        "chapters": 74,
+        "words": 83883
+      },
+      {
+        "title": "The Economist · 2026-08-01",
+        "chapters": 71,
+        "words": 62370
+      },
+      {
+        "title": "The Economist · 2026-08-08",
+        "chapters": 69,
+        "words": 64374
+      },
+      {
+        "title": "The Economist · 2026-08-15",
+        "chapters": 75,
+        "words": 63862
+      },
+      {
+        "title": "The Economist · 2026-08-22",
+        "chapters": 71,
+        "words": 63184
+      },
+      {
+        "title": "The Economist · 2026-08-29",
+        "chapters": 69,
+        "words": 61738
+      },
+      {
+        "title": "The Economist · 2026-09-05",
+        "chapters": 78,
+        "words": 70506
+      },
+      {
+        "title": "The Economist · 2026-09-12",
+        "chapters": 70,
+        "words": 68665
+      },
+      {
+        "title": "The Economist · 2026-09-19",
+        "chapters": 75,
+        "words": 65012
+      },
+      {
+        "title": "The Economist · 2026-09-26",
+        "chapters": 74,
+        "words": 66409
+      },
+      {
+        "title": "The Economist · 2026-10-03",
+        "chapters": 72,
+        "words": 66580
+      },
+      {
+        "title": "The Economist · 2026-10-10",
+        "chapters": 72,
+        "words": 64223
+      },
+      {
+        "title": "The Economist · 2026-10-17",
+        "chapters": 73,
+        "words": 65685
+      },
+      {
+        "title": "The Economist · 2026-10-24",
+        "chapters": 73,
+        "words": 70492
+      },
+      {
+        "title": "The Economist · 2026-10-31",
+        "chapters": 74,
+        "words": 67369
+      },
+      {
+        "title": "The Economist · 2026-11-07",
+        "chapters": 75,
+        "words": 64541
+      },
+      {
+        "title": "The Economist · 2026-11-14",
+        "chapters": 74,
+        "words": 64851
+      },
+      {
+        "title": "The Economist · 2026-11-21",
+        "chapters": 79,
+        "words": 66393
+      },
+      {
+        "title": "The Economist · 2026-11-28",
+        "chapters": 71,
+        "words": 65076
+      },
+      {
+        "title": "The Economist · 2026-12-05",
+        "chapters": 74,
+        "words": 64756
+      },
+      {
+        "title": "The Economist · 2026-12-12",
+        "chapters": 72,
+        "words": 64374
+      },
+      {
+        "title": "The Economist · 2026-12-19",
+        "chapters": 81,
+        "words": 95069
+      }
+    ],
+    "failed": []
+  },
+  "books": [
+    {
+      "id": "economist-2025-01-04",
+      "title": "The Economist · 2025-01-04",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-01-04.js",
+      "chapterCount": 60,
+      "wordCount": 56991,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-01-11",
+      "title": "The Economist · 2025-01-11",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-01-11.js",
+      "chapterCount": 79,
+      "wordCount": 71601,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-01-18",
+      "title": "The Economist · 2025-01-18",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-01-18.js",
+      "chapterCount": 73,
+      "wordCount": 64451,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-01-25",
+      "title": "The Economist · 2025-01-25",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-01-25.js",
+      "chapterCount": 73,
+      "wordCount": 64944,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-02-01",
+      "title": "The Economist · 2025-02-01",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-02-01.js",
+      "chapterCount": 72,
+      "wordCount": 65417,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-02-08",
+      "title": "The Economist · 2025-02-08",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-02-08.js",
+      "chapterCount": 71,
+      "wordCount": 63803,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-02-15",
+      "title": "The Economist · 2025-02-15",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-02-15.js",
+      "chapterCount": 77,
+      "wordCount": 68311,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-02-22",
+      "title": "The Economist · 2025-02-22",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-02-22.js",
+      "chapterCount": 70,
+      "wordCount": 65784,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-03-01",
+      "title": "The Economist · 2025-03-01",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-03-01.js",
+      "chapterCount": 83,
+      "wordCount": 74275,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-03-08",
+      "title": "The Economist · 2025-03-08",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-03-08.js",
+      "chapterCount": 73,
+      "wordCount": 66652,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-03-15",
+      "title": "The Economist · 2025-03-15",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-03-15.js",
+      "chapterCount": 77,
+      "wordCount": 68901,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-03-22",
+      "title": "The Economist · 2025-03-22",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-03-22.js",
+      "chapterCount": 75,
+      "wordCount": 65250,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-03-29",
+      "title": "The Economist · 2025-03-29",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-03-29.js",
+      "chapterCount": 74,
+      "wordCount": 67724,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-04-05",
+      "title": "The Economist · 2025-04-05",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-04-05.js",
+      "chapterCount": 75,
+      "wordCount": 67395,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-04-12",
+      "title": "The Economist · 2025-04-12",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-04-12.js",
+      "chapterCount": 75,
+      "wordCount": 67047,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-04-19",
+      "title": "The Economist · 2025-04-19",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-04-19.js",
+      "chapterCount": 86,
+      "wordCount": 67961,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-04-26",
+      "title": "The Economist · 2025-04-26",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-04-26.js",
+      "chapterCount": 88,
+      "wordCount": 68206,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-05-03",
+      "title": "The Economist · 2025-05-03",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-05-03.js",
+      "chapterCount": 72,
+      "wordCount": 64724,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-05-10",
+      "title": "The Economist · 2025-05-10",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-05-10.js",
+      "chapterCount": 77,
+      "wordCount": 67438,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-05-17",
+      "title": "The Economist · 2025-05-17",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-05-17.js",
+      "chapterCount": 75,
+      "wordCount": 67191,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-05-24",
+      "title": "The Economist · 2025-05-24",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-05-24.js",
+      "chapterCount": 73,
+      "wordCount": 64945,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-05-31",
+      "title": "The Economist · 2025-05-31",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-05-31.js",
+      "chapterCount": 78,
+      "wordCount": 71320,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-06-07",
+      "title": "The Economist · 2025-06-07",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-06-07.js",
+      "chapterCount": 68,
+      "wordCount": 66260,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-06-14",
+      "title": "The Economist · 2025-06-14",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-06-14.js",
+      "chapterCount": 69,
+      "wordCount": 64771,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-06-21",
+      "title": "The Economist · 2025-06-21",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-06-21.js",
+      "chapterCount": 73,
+      "wordCount": 64974,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-06-28",
+      "title": "The Economist · 2025-06-28",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-06-28.js",
+      "chapterCount": 71,
+      "wordCount": 65639,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-07-05",
+      "title": "The Economist · 2025-07-05",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-07-05.js",
+      "chapterCount": 75,
+      "wordCount": 66063,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-07-12",
+      "title": "The Economist · 2025-07-12",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-07-12.js",
+      "chapterCount": 73,
+      "wordCount": 66961,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-07-19",
+      "title": "The Economist · 2025-07-19",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-07-19.js",
+      "chapterCount": 71,
+      "wordCount": 64306,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-07-26",
+      "title": "The Economist · 2025-07-26",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-07-26.js",
+      "chapterCount": 71,
+      "wordCount": 85123,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-08-02",
+      "title": "The Economist · 2025-08-02",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-08-02.js",
+      "chapterCount": 73,
+      "wordCount": 64499,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-08-09",
+      "title": "The Economist · 2025-08-09",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-08-09.js",
+      "chapterCount": 70,
+      "wordCount": 66002,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-08-16",
+      "title": "The Economist · 2025-08-16",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-08-16.js",
+      "chapterCount": 73,
+      "wordCount": 62743,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-08-23",
+      "title": "The Economist · 2025-08-23",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-08-23.js",
+      "chapterCount": 72,
+      "wordCount": 63439,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-08-30",
+      "title": "The Economist · 2025-08-30",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-08-30.js",
+      "chapterCount": 70,
+      "wordCount": 68996,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-09-06",
+      "title": "The Economist · 2025-09-06",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-09-06.js",
+      "chapterCount": 73,
+      "wordCount": 64206,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-09-13",
+      "title": "The Economist · 2025-09-13",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-09-13.js",
+      "chapterCount": 76,
+      "wordCount": 66916,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-09-20",
+      "title": "The Economist · 2025-09-20",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-09-20.js",
+      "chapterCount": 73,
+      "wordCount": 68896,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-09-27",
+      "title": "The Economist · 2025-09-27",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-09-27.js",
+      "chapterCount": 73,
+      "wordCount": 68307,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-10-04",
+      "title": "The Economist · 2025-10-04",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-10-04.js",
+      "chapterCount": 76,
+      "wordCount": 64823,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-10-11",
+      "title": "The Economist · 2025-10-11",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-10-11.js",
+      "chapterCount": 69,
+      "wordCount": 70277,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-10-18",
+      "title": "The Economist · 2025-10-18",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-10-18.js",
+      "chapterCount": 79,
+      "wordCount": 72147,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-10-25",
+      "title": "The Economist · 2025-10-25",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-10-25.js",
+      "chapterCount": 70,
+      "wordCount": 64628,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-11-01",
+      "title": "The Economist · 2025-11-01",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-11-01.js",
+      "chapterCount": 76,
+      "wordCount": 65454,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-11-08",
+      "title": "The Economist · 2025-11-08",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-11-08.js",
+      "chapterCount": 79,
+      "wordCount": 80006,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-11-15",
+      "title": "The Economist · 2025-11-15",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-11-15.js",
+      "chapterCount": 71,
+      "wordCount": 63978,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-11-22",
+      "title": "The Economist · 2025-11-22",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-11-22.js",
+      "chapterCount": 70,
+      "wordCount": 67126,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-11-29",
+      "title": "The Economist · 2025-11-29",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-11-29.js",
+      "chapterCount": 74,
+      "wordCount": 64103,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-12-06",
+      "title": "The Economist · 2025-12-06",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-12-06.js",
+      "chapterCount": 76,
+      "wordCount": 64805,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-12-13",
+      "title": "The Economist · 2025-12-13",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-12-13.js",
+      "chapterCount": 74,
+      "wordCount": 68975,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-12-20",
+      "title": "The Economist · 2025-12-20",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-12-20.js",
+      "chapterCount": 72,
+      "wordCount": 85383,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2025-12-27",
+      "title": "The Economist · 2025-12-27",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2025-12-27.js",
+      "chapterCount": 74,
+      "wordCount": 87873,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-01-03",
+      "title": "The Economist · 2026-01-03",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-01-03.js",
+      "chapterCount": 60,
+      "wordCount": 55513,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-01-10",
+      "title": "The Economist · 2026-01-10",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-01-10.js",
+      "chapterCount": 67,
+      "wordCount": 61553,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-01-17",
+      "title": "The Economist · 2026-01-17",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-01-17.js",
+      "chapterCount": 76,
+      "wordCount": 68871,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-01-24",
+      "title": "The Economist · 2026-01-24",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-01-24.js",
+      "chapterCount": 72,
+      "wordCount": 62825,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-01-31",
+      "title": "The Economist · 2026-01-31",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-01-31.js",
+      "chapterCount": 73,
+      "wordCount": 69206,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-02-07",
+      "title": "The Economist · 2026-02-07",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-02-07.js",
+      "chapterCount": 78,
+      "wordCount": 68914,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-02-14",
+      "title": "The Economist · 2026-02-14",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-02-14.js",
+      "chapterCount": 73,
+      "wordCount": 65520,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-02-21",
+      "title": "The Economist · 2026-02-21",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-02-21.js",
+      "chapterCount": 72,
+      "wordCount": 71590,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-02-28",
+      "title": "The Economist · 2026-02-28",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-02-28.js",
+      "chapterCount": 74,
+      "wordCount": 66886,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-03-07",
+      "title": "The Economist · 2026-03-07",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-03-07.js",
+      "chapterCount": 67,
+      "wordCount": 62348,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-03-14",
+      "title": "The Economist · 2026-03-14",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-03-14.js",
+      "chapterCount": 75,
+      "wordCount": 69776,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-03-21",
+      "title": "The Economist · 2026-03-21",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-03-21.js",
+      "chapterCount": 72,
+      "wordCount": 68639,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-03-28",
+      "title": "The Economist · 2026-03-28",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-03-28.js",
+      "chapterCount": 83,
+      "wordCount": 72595,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-04-04",
+      "title": "The Economist · 2026-04-04",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-04-04.js",
+      "chapterCount": 70,
+      "wordCount": 66320,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-04-11",
+      "title": "The Economist · 2026-04-11",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-04-11.js",
+      "chapterCount": 74,
+      "wordCount": 65755,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-04-18",
+      "title": "The Economist · 2026-04-18",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-04-18.js",
+      "chapterCount": 77,
+      "wordCount": 69267,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-04-25",
+      "title": "The Economist · 2026-04-25",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-04-25.js",
+      "chapterCount": 73,
+      "wordCount": 69668,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-05-02",
+      "title": "The Economist · 2026-05-02",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-05-02.js",
+      "chapterCount": 73,
+      "wordCount": 64653,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-05-09",
+      "title": "The Economist · 2026-05-09",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-05-09.js",
+      "chapterCount": 75,
+      "wordCount": 66494,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-05-16",
+      "title": "The Economist · 2026-05-16",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-05-16.js",
+      "chapterCount": 73,
+      "wordCount": 69085,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-05-23",
+      "title": "The Economist · 2026-05-23",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-05-23.js",
+      "chapterCount": 74,
+      "wordCount": 69022,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-05-30",
+      "title": "The Economist · 2026-05-30",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-05-30.js",
+      "chapterCount": 68,
+      "wordCount": 65585,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-06-06",
+      "title": "The Economist · 2026-06-06",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-06-06.js",
+      "chapterCount": 79,
+      "wordCount": 73218,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-06-13",
+      "title": "The Economist · 2026-06-13",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-06-13.js",
+      "chapterCount": 78,
+      "wordCount": 72060,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-06-20",
+      "title": "The Economist · 2026-06-20",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-06-20.js",
+      "chapterCount": 76,
+      "wordCount": 65839,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-06-27",
+      "title": "The Economist · 2026-06-27",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-06-27.js",
+      "chapterCount": 73,
+      "wordCount": 67637,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-07-04",
+      "title": "The Economist · 2026-07-04",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-07-04.js",
+      "chapterCount": 72,
+      "wordCount": 74681,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-07-11",
+      "title": "The Economist · 2026-07-11",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-07-11.js",
+      "chapterCount": 74,
+      "wordCount": 71163,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-07-18",
+      "title": "The Economist · 2026-07-18",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-07-18.js",
+      "chapterCount": 69,
+      "wordCount": 65668,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-07-25",
+      "title": "The Economist · 2026-07-25",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-07-25.js",
+      "chapterCount": 74,
+      "wordCount": 83883,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-08-01",
+      "title": "The Economist · 2026-08-01",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-08-01.js",
+      "chapterCount": 71,
+      "wordCount": 62370,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-08-08",
+      "title": "The Economist · 2026-08-08",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-08-08.js",
+      "chapterCount": 69,
+      "wordCount": 64374,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-08-15",
+      "title": "The Economist · 2026-08-15",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-08-15.js",
+      "chapterCount": 75,
+      "wordCount": 63862,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-08-22",
+      "title": "The Economist · 2026-08-22",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-08-22.js",
+      "chapterCount": 71,
+      "wordCount": 63184,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-08-29",
+      "title": "The Economist · 2026-08-29",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-08-29.js",
+      "chapterCount": 69,
+      "wordCount": 61738,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-09-05",
+      "title": "The Economist · 2026-09-05",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-09-05.js",
+      "chapterCount": 78,
+      "wordCount": 70506,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-09-12",
+      "title": "The Economist · 2026-09-12",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-09-12.js",
+      "chapterCount": 70,
+      "wordCount": 68665,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-09-19",
+      "title": "The Economist · 2026-09-19",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-09-19.js",
+      "chapterCount": 75,
+      "wordCount": 65012,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-09-26",
+      "title": "The Economist · 2026-09-26",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-09-26.js",
+      "chapterCount": 74,
+      "wordCount": 66409,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-10-03",
+      "title": "The Economist · 2026-10-03",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-10-03.js",
+      "chapterCount": 72,
+      "wordCount": 66580,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-10-10",
+      "title": "The Economist · 2026-10-10",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-10-10.js",
+      "chapterCount": 72,
+      "wordCount": 64223,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-10-17",
+      "title": "The Economist · 2026-10-17",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-10-17.js",
+      "chapterCount": 73,
+      "wordCount": 65685,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-10-24",
+      "title": "The Economist · 2026-10-24",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-10-24.js",
+      "chapterCount": 73,
+      "wordCount": 70492,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-10-31",
+      "title": "The Economist · 2026-10-31",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-10-31.js",
+      "chapterCount": 74,
+      "wordCount": 67369,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-11-07",
+      "title": "The Economist · 2026-11-07",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-11-07.js",
+      "chapterCount": 75,
+      "wordCount": 64541,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-11-14",
+      "title": "The Economist · 2026-11-14",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-11-14.js",
+      "chapterCount": 74,
+      "wordCount": 64851,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-11-21",
+      "title": "The Economist · 2026-11-21",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-11-21.js",
+      "chapterCount": 79,
+      "wordCount": 66393,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-11-28",
+      "title": "The Economist · 2026-11-28",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-11-28.js",
+      "chapterCount": 71,
+      "wordCount": 65076,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-12-05",
+      "title": "The Economist · 2026-12-05",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-12-05.js",
+      "chapterCount": 74,
+      "wordCount": 64756,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-12-12",
+      "title": "The Economist · 2026-12-12",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-12-12.js",
+      "chapterCount": 72,
+      "wordCount": 64374,
+      "parseError": ""
+    },
+    {
+      "id": "economist-2026-12-19",
+      "title": "The Economist · 2026-12-19",
+      "format": "epub",
+      "textStatus": "ready",
+      "textFile": "js/data/books/economist-2026-12-19.js",
+      "chapterCount": 81,
+      "wordCount": 95069,
+      "parseError": ""
+    }
+  ]
+}

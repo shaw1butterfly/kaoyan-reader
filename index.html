@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="standard">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>考研外刊精读库 · kaoyan-reader</title>
+  <meta name="description" content="考研英语同源外刊精读阅读器：外刊书架、分段原文、核心词汇、长难句解析、考研式自测题。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand">
+        <span class="brand-mark">K</span>
+        <div>
+          <h1>考研外刊精读库</h1>
+          <p class="brand-sub">kaoyan-reader · 外刊书架 + 考研精读双模式</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a class="ghost-link" href="book.html">电子书预览</a>
+        <button type="button" id="import-btn" class="ghost-link ghost-btn" aria-expanded="false">导入文章</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <section class="intro">
+      <h2>书库 + 精读，双模式</h2>
+      <p><strong>外刊书架</strong>收录本机扫描到的 Economist 电子书，可浏览全书目录与章节；看到合适的段落，框选后一键「转为精读练习」。<strong>精读练习库</strong>是人工加工完成的篇目：分段原文与对照译文、考研高频词、短语积累、长难句解析、4 道考研式单选题及逐项错因分析。</p>
+      <ul class="usage-list">
+        <li>点开书架卡片进入电子书预览，框选一段英文即可生成精读草稿，随后跳入三栏精读阅读器。</li>
+        <li>阅读器正文任意单词可点击查词，预先生词与右侧词卡双向联动；每段可展开译文、跟读英文。</li>
+        <li>题目点选即判分，交卷后展示定位句、做题思路与逐选项陷阱；护眼模式、查词开关会自动记住。</li>
+      </ul>
+    </section>
+
+    <!-- 模式 A：手动导入。浏览器只能用 <input type="file"> 让用户主动选文件，
+         不能遍历 D:\... 之类的本地目录，见 scripts/scan-economist.js 头部说明。 -->
+    <section id="import-panel" class="import-panel" hidden>
+      <div class="import-head">
+        <h2 class="section-title">导入文章（模式 A · 手动单文件导入）</h2>
+        <button type="button" id="import-close" class="mini-btn">收起 ×</button>
+      </div>
+      <p class="import-warning">导入只是生成草稿，必须人工校验、完善内容之后才能上线使用。浏览器受 <code>file://</code> 安全限制，无法直接遍历本地文件夹；请手动选择电子书或文本文件，或改用 Node 批量扫描脚本。图片扫描版 PDF、DRM 加密电子书无法提取文字。</p>
+      <div class="import-form">
+        <label class="file-label" for="import-file">选择外刊文件（.epub / .mobi / .pdf / .txt / .md）</label>
+        <input type="file" id="import-file" accept=".epub,.mobi,.pdf,.txt,.md,text/plain">
+        <label class="file-label" for="import-source">来源</label>
+        <input type="text" id="import-source" value="The Economist" placeholder="如 The Economist">
+      </div>
+      <div id="import-status" class="import-status" aria-live="polite"></div>
+      <!-- 电子书解析成功后出现：预览全书 / 选取段落生成精读草稿 -->
+      <div id="ebook-actions" class="ebook-actions" hidden>
+        <p class="section-hint">已解析电子书，选择下一步操作：</p>
+        <button type="button" id="ebook-preview" class="primary-btn">预览全书</button>
+        <button type="button" id="ebook-pick" class="mini-btn">选取段落生成精读草稿</button>
+        <button type="button" id="ebook-draft" class="mini-btn">直接用首章生成草稿</button>
+      </div>
+      <div id="import-preview" class="import-preview" hidden>
+        <div id="import-preview-body" class="import-preview-body"></div>
+        <div class="import-actions">
+          <button type="button" id="draft-save" class="primary-btn">加入本站草稿</button>
+          <button type="button" id="draft-edit" class="mini-btn">DeepSeek 生成译文 + 阅读习题</button>
+          <button type="button" id="draft-download" class="mini-btn">下载 JS 片段（供脚本合并）</button>
+          <button type="button" id="draft-copy" class="mini-btn">复制 JSON</button>
+        </div>
+        <p class="import-note">「加入本站草稿」只写入本机 localStorage 并即时显示，不会修改磁盘上的 articles.js；要正式入库，请下载片段后用 <code>node scripts/scan-economist.js --merge 片段.js</code> 合并，并人工补全生词、长难句、短语、考研习题与翻译。</p>
+      </div>
+    </section>
+
+    <!-- ===== 书架视图：外刊书库（Node 脚本扫描产物 js/data/books.js） ===== -->
+    <section class="home-section" id="bookshelf">
+      <div class="home-toolbar">
+        <h2 class="section-title">外刊书架 <span class="section-sub">BOOKSHELF</span></h2>
+        <span id="book-count" class="count-pill"></span>
+      </div>
+      <p class="section-hint">由 <code>node scripts/scan-economist.js --booklist</code> 扫描本地 Economist 目录生成；网页不能遍历本地文件夹。点卡片可浏览全书目录与章节，框选段落转为精读练习。</p>
+      <div class="filter-bar">
+        <input type="search" id="book-search" class="search-input" placeholder="搜索书名 / 日期 / 来源…" aria-label="搜索电子书">
+        <div id="book-filter-group" class="filter-group" role="group" aria-label="文件格式筛选">
+          <button type="button" class="filter-btn is-active" data-fmt="all">全部格式</button>
+          <button type="button" class="filter-btn" data-fmt="epub">EPUB</button>
+          <button type="button" class="filter-btn" data-fmt="mobi">MOBI</button>
+          <button type="button" class="filter-btn" data-fmt="pdf">PDF</button>
+        </div>
+      </div>
+      <div id="bookshelf-grid" class="book-grid" aria-live="polite"></div>
+      <p id="bookshelf-empty" class="empty-hint" hidden>还没有书架数据。请运行 <code>node scripts/scan-economist.js --booklist</code> 生成 js/data/books.js。</p>
+      <p id="bookshelf-no-match" class="empty-hint" hidden>没有匹配的电子书，试试更换关键词或格式筛选。</p>
+    </section>
+
+    <!-- ===== 精读练习库：原有卡片列表 ===== -->
+    <section class="home-section" id="reading-library">
+      <div class="home-toolbar">
+        <h2 class="section-title">精读练习库 <span class="section-sub">READING PRACTICE</span></h2>
+        <span id="article-count" class="count-pill"></span>
+      </div>
+      <p class="section-hint">已人工加工完成、带考研习题与长难句解析的精读篇目；草稿带「草稿」徽章，需人工补全后才能上线。</p>
+      <div class="filter-bar">
+        <input type="search" id="search-input" class="search-input" placeholder="搜索标题 / 来源 / 题材 / 作者…" aria-label="搜索文章">
+        <div id="filter-group" class="filter-group" role="group" aria-label="来源分类筛选">
+          <button type="button" class="filter-btn is-active" data-cat="all">全部</button>
+          <button type="button" class="filter-btn" data-cat="economist">The Economist</button>
+          <button type="button" class="filter-btn" data-cat="考研精读">考研精读</button>
+        </div>
+      </div>
+
+      <div id="article-grid" class="card-grid" aria-live="polite"></div>
+      <p id="empty-hint" class="empty-hint" hidden>还没有文章数据，请向 js/data/articles.js 追加一篇文章对象。</p>
+      <p id="no-match-hint" class="empty-hint" hidden>没有匹配的文章，试试更换关键词或来源筛选。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>原文仅供个人学习与研究使用，版权归原刊物所有，附来源链接，不作商业用途。AI 生成的译文与解析须人工复核后入库。</p>
+  </footer>
+
+  <script src="js/data/articles.js"></script>
+  <script src="js/data/books.js"></script>
+  <script src="js/vendor/jszip.min.js"></script>
+  <script src="js/vendor/epub.min.js"></script>
+  <script src="js/vendor/pdf.min.js"></script>
+  <script src="js/vendor/ebook-parse.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
